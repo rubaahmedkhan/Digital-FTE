@@ -1,0 +1,68 @@
+# ==================== SECRETS & CREDENTIALS ====================
+.env
+*.env
+token.json
+watchers/token.json
+client_secret_*.json
+
+# ==================== SESSION DATA ====================
+linkedin_session/
+whatsapp_session/
+watchers/linkedin_session/
+watchers/whatsapp_session/
+
+# ==================== PYTHON ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+uv.lock
+
+# ==================== NODE.JS ====================
+node_modules/
+package-lock.json
+
+# ==================== LOGS & TEMP FILES ====================
+logs/
+*.log
+tmpclaude-*
+nul
+
+# ==================== OBSIDIAN ====================
+AI_Employee_Vault/.obsidian/
+
+# ==================== VAULT DATA (user-specific) ====================
+AI_Employee_Vault/Needs_Action/*.md
+AI_Employee_Vault/Done/*.md
+AI_Employee_Vault/Approved/*.md
+AI_Employee_Vault/Rejected/*.md
+AI_Employee_Vault/Pending_Approval/*.md
+AI_Employee_Vault/Plans/*.md
+AI_Employee_Vault/Inbox/*
+AI_Employee_Vault/LinkedIn_Pending_Posts/*.md
+AI_Employee_Vault/LinkedIn_Posted/*.md
+AI_Employee_Vault/.linkedin_history.json
+AI_Employee_Vault/.whatsapp_history.json
+AI_Employee_Vault/.claude/
+
+# ==================== IDE & OS ====================
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ==================== MISC ====================
+*.bat
+!start_all_watchers.bat
+github.md
+check.md
+guide.md

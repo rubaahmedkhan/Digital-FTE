@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "email": {
+      "command": "node",
+      "args": ["D:\\DigitalEmploy\\mcp-servers\\email-server\\index.js"],
+      "env": {
+        "GMAIL_TOKEN_PATH": "D:\\DigitalEmploy\\watchers\\token.json",
+        "GMAIL_CREDENTIALS_PATH": "D:\\DigitalEmploy\\client_secret_483756140400-8ivo73bj3veeft4qije6n6ti4r1ft86b.apps.googleusercontent.com.json"
+      }
+    }
+  }
+}
